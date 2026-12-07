@@ -151,7 +151,7 @@
     },
     "USE_BARCODES": {
       "VALUE": true,
-      "ORGANISATIONS": [21, 81]
+      "ORGANISATIONS": [21, 81, 93]
     },
     "SHOW_GOOGLE_FORMS": {
       "VALUE": true,
