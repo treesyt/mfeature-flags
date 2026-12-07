@@ -14,7 +14,7 @@
     },
     "FARMER_SUPPORT": {
       "VALUE": true,
-      "ORGANISATIONS": [21, 70],
+      "ORGANISATIONS": [21, 70, 93],
       "TRUE_FOR": {
         "AGENT": [447, 208, 431, 451, 448, 211]
       }
@@ -32,7 +32,7 @@
     },
     "INVENTORY_MANAGEMENT": {
       "VALUE": true,
-      "ORGANISATIONS": [21, 70]
+      "ORGANISATIONS": [21, 70, 93]
     },
     "INVENTORY_PRE": {
       "VALUE": true
@@ -213,7 +213,7 @@
     },
     "WEEKLY_ACTIVITIES": {
       "VALUE": true,
-      "ORGANISATIONS": [21]
+      "ORGANISATIONS": [21, 93]
     },
     "WEEKLY_BUDGET_AI_SHADOW_REVIEW": {
       "VALUE": true
