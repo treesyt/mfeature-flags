@@ -6,22 +6,22 @@
     },
     "TRAINING": {
       "VALUE": true,
-      "ORGANISATIONS": [21, 70, 92, 93, 99]
+      "ORGANISATIONS": [21, 49, 70, 92, 93, 99]
     },
     "GREEN_TRACKER": {
       "VALUE": true,
-      "ORGANISATIONS": [21, 70, 93]
+      "ORGANISATIONS": [21, 49, 70, 93]
     },
     "FARMER_SUPPORT": {
       "VALUE": true,
-      "ORGANISATIONS": [21, 70, 93],
+      "ORGANISATIONS": [21, 49, 70, 93],
       "TRUE_FOR": {
         "AGENT": [447, 208, 431, 451, 448, 211]
       }
     },
     "PURCHASES": {
       "VALUE": true,
-      "ORGANISATIONS": [21, 70, 81, 92, 93, 99]
+      "ORGANISATIONS": [21, 49, 70, 81, 92, 93, 99]
     },
     "BYPASS_PURCHASE_REQUEST": {
       "VALUE": true,
@@ -32,7 +32,7 @@
     },
     "INVENTORY_MANAGEMENT": {
       "VALUE": true,
-      "ORGANISATIONS": [21, 70, 93]
+      "ORGANISATIONS": [21, 49, 70, 93]
     },
     "INVENTORY_PRE": {
       "VALUE": true
