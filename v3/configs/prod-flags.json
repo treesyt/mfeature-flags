@@ -236,7 +236,10 @@
     },
     "WEEKLY_ACTIVITIES": {
       "VALUE": true,
-      "ORGANISATIONS": [21]
+      "ORGANISATIONS": [21],
+      "FALSE_FOR": {
+        "AGENT": [740]
+      }
     },
     "WEEKLY_BUDGET_AI_SHADOW_REVIEW": {
       "VALUE": true
